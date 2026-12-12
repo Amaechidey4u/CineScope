@@ -1,0 +1,255 @@
+.hero {
+  position: relative;
+  min-height: 680px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.hero-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(16, 17, 22, 1) 0%,
+      rgba(16, 17, 22, 0.9) 35%,
+      rgba(16, 17, 22, 0.3) 75%,
+      rgba(16, 17, 22, 0.15) 100%
+    ),
+    linear-gradient(0deg, var(--bg-primary) 0%, transparent 35%),
+    url("../assets/images/Blade\ Runner\ 2049\ \(2017\).jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  transform: scale(1.02);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  padding-block: 100px;
+}
+
+.hero-label {
+  display: inline-block;
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+}
+
+.hero-subtitle {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+  color: var(--text-muted);
+}
+
+.hero-content h1 {
+  max-width: 700px;
+  font-size: clamp(42px, 6vw, 76px);
+  font-weight: 800;
+  letter-spacing: -2px;
+  line-height: 1.08;
+}
+
+.hero-content h1 span {
+  display: block;
+  color: var(--accent);
+}
+
+.hero-description {
+  max-width: 480px;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-top: 25px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.hero-indicator {
+  position: absolute;
+  bottom: 35px;
+  right: 5%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.hero-indicator span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.hero-indicator p {
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.movie-section {
+  padding-block: 75px;
+}
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.genre-section {
+  background: var(--bg-secondary);
+  padding-block: 80px;
+}
+
+.genre-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.discovery-banner {
+  position: relative;
+  margin-block: 80px;
+  padding: 75px 60px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      circle at 90% 20%,
+      rgba(201, 164, 92, 0.16),
+      transparent 35%
+    ),
+    var(--bg-secondary);
+}
+
+.discovery-content {
+  max-width: 650px;
+}
+
+.discovery-content h2 {
+  font-size: clamp(30px, 4vw, 46px);
+  margin-bottom: 18px;
+}
+
+.discovery-content h2 span {
+  color: var(--accent);
+}
+
+.discovery-content p {
+  max-width: 500px;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 28px;
+}
+
+.movie-card {
+  min-width: 0;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-7px);
+}
+
+.movie-card-link {
+  display: block;
+  color: inherit;
+}
+
+.movie-poster {
+  position: relative;
+  aspect-ratio: 2 / 3;
+  overflow: hidden;
+  border-radius: 8px;
+  background: var(--bg-tertiary);
+}
+
+.movie-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.movie-card:hover .movie-poster img {
+  transform: scale(1.05);
+}
+
+.movie-rating {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  padding: 6px 9px;
+  background: rgba(16, 17, 22, 0.9);
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 700;
+  border-radius: 4px;
+}
+
+.movie-info {
+  padding-top: 13px;
+}
+
+.movie-info h3 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.4;
+  margin-bottom: 5px;
+}
+
+.movie-info p {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+.genre-card {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: 150px;
+  padding: 22px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: linear-gradient(135deg, #292a30, #191b22);
+  transition: all 0.3s ease;
+}
+
+.genre-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-5px);
+  background: linear-gradient(135deg, #39332a, #191b22);
+}
+
+.genre-card-content h3 {
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+}
+
+.genre-card-content span {
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 600;
+}

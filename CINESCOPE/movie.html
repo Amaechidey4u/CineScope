@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Explore movie details, ratings, cast, trailers and more on CineScope."
+    />
+
+    <title>Movie Details | CineScope</title>
+
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/header.css" />
+    <link rel="stylesheet" href="./css/footer.css" />
+    <link rel="stylesheet" href="./css/movie.css" />
+    <link rel="stylesheet" href="./css/responsive.css" />
+
+    <script type="module" src="./js/main.js"></script>
+  </head>
+
+  <body data-page="movie-details">
+    <header class="header">
+      <nav class="navbar container">
+        <a href="./index.html" class="logo">
+          CINE<span>SCOPE</span><span class="logo-dot">.</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="navMenu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-menu" id="navMenu">
+          <ul class="nav-links">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./movies.html">Movies</a></li>
+            <li><a href="./genres.html">Genres</a></li>
+            <li><a href="./trending.html">Trending</a></li>
+            <li><a href="./watchlist.html">Watchlist</a></li>
+          </ul>
+
+          <a href="./movies.html" class="nav-search">
+            <span>Explore</span>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="movie-details-hero" id="movieDetailsHero">
+        <div class="movie-details-backdrop" id="movieBackdrop"></div>
+
+        <div class="container movie-details-content">
+          <div class="movie-details-poster" id="moviePoster"></div>
+
+          <div class="movie-details-info" id="movieInfo">
+            <p class="section-label">CINESCOPE MOVIE PROFILE</p>
+            <h1 id="movieTitle">Loading movie...</h1>
+
+            <p id="movieTagline" class="movie-tagline"></p>
+
+            <div id="movieMeta" class="movie-meta"></div>
+
+            <div id="movieGenres" class="movie-genres"></div>
+
+            <p id="movieOverview" class="movie-overview"></p>
+
+            <div class="movie-details-actions">
+              <button id="watchlistButton" class="btn btn-primary">
+                + Add to Watchlist
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="details-section container" id="castSection">
+        <div class="section-heading">
+          <div>
+            <span class="section-label">THE PEOPLE BEHIND THE STORY</span>
+            <h2>Top Cast</h2>
+          </div>
+        </div>
+
+        <div class="cast-grid" id="castGrid"></div>
+      </section>
+
+      <section class="details-section container" id="trailerSection">
+        <div class="section-heading">
+          <div>
+            <span class="section-label">WATCH THE PREVIEW</span>
+            <h2>Official Trailer</h2>
+          </div>
+        </div>
+
+        <div class="trailer-container" id="trailerContainer"></div>
+      </section>
+
+      <section class="details-section container" id="similarSection">
+        <div class="section-heading">
+          <div>
+            <span class="section-label">MORE TO DISCOVER</span>
+            <h2>Similar Movies</h2>
+          </div>
+        </div>
+
+        <div class="movie-grid" id="similarMovies"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="footer-brand">
+          <a href="./index.html" class="logo">
+            CINE<span>SCOPE</span><span class="logo-dot">.</span>
+          </a>
+
+          <p>
+            Discover movies. Explore stories. Find your next cinematic
+            experience.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h3>Explore</h3>
+          <a href="./movies.html">Movies</a>
+          <a href="./genres.html">Genres</a>
+          <a href="./trending.html">Trending</a>
+          <a href="./watchlist.html">Watchlist</a>
+        </div>
+
+        <div class="footer-links">
+          <h3>Discover</h3>
+          <a href="./about.html">About CineScope</a>
+          <a href="./movies.html">Explore Films</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom container">
+        <p>© <span id="currentYear"></span> CineScope. All rights reserved.</p>
+
+        <p class="tmdb-notice">
+          Movie data and images powered by TMDB. CineScope is not endorsed or
+          certified by TMDB.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

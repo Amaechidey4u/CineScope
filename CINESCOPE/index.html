@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Discover movies, explore trending films, browse genres and find your next favourite movie with CineScope."
+    />
+
+    <title>CineScope | Discover Your Next Favourite Movie</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/header.css" />
+    <link rel="stylesheet" href="./css/footer.css" />
+    <link rel="stylesheet" href="./css/home.css" />
+    <link rel="stylesheet" href="./css/responsive.css" />
+
+    <script type="module" src="./js/main.js"></script>
+  </head>
+
+  <body>
+    <header class="header" id="header">
+      <nav class="navbar container">
+        <a href="./index.html" class="logo">
+          <img
+            src="./assets/images/CineScope Golden Film Reel Logo.png"
+            alt=""
+          />
+          CINE<span>SCOPE</span><span class="logo-dot">.</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="navMenu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-menu" id="navMenu">
+          <ul class="nav-links">
+            <li><a href="./index.html" class="active">Home</a></li>
+            <li><a href="./movies.html">Movies</a></li>
+            <li><a href="./genres.html">Genres</a></li>
+            <li><a href="./trending.html">Trending</a></li>
+            <li><a href="./watchlist.html">Watchlist</a></li>
+          </ul>
+
+          <a
+            href="./movies.html"
+            class="nav-search"
+            aria-label="Explore movies"
+          >
+            <span>Explore</span>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero-backdrop" id="heroBackdrop"></div>
+
+        <div class="hero-content container">
+          <span class="hero-label">YOUR WORLD OF CINEMA</span>
+
+          <p class="hero-subtitle">WELCOME TO CINESCOPE</p>
+
+          <h1>
+            Discover Your Next
+            <span>Favourite Movie.</span>
+          </h1>
+
+          <p class="hero-description">
+            From timeless classics to the latest releases, explore movies,
+            discover stories and find something worth watching.
+          </p>
+
+          <div class="hero-actions">
+            <a href="./movies.html" class="btn btn-primary"> Explore Movies </a>
+
+            <a href="./trending.html" class="btn btn-secondary">
+              Discover Trending
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-indicator">
+          <span></span>
+          <p>EXPLORE THE WORLD OF FILM</p>
+        </div>
+      </section>
+
+      <section class="movie-section container" id="trending">
+        <div class="section-heading">
+          <div>
+            <span class="section-label">WHAT'S POPULAR</span>
+            <h2>Trending This Week</h2>
+          </div>
+
+          <a href="./trending.html" class="view-all">
+            View All <span>↗</span>
+          </a>
+        </div>
+
+        <div class="movie-grid" id="trendingMovies"></div>
+      </section>
+
+      <section class="movie-section container" id="popular">
+        <div class="section-heading">
+          <div>
+            <span class="section-label">THE CROWD FAVOURITES</span>
+            <h2>Popular Movies</h2>
+          </div>
+
+          <a href="./movies.html" class="view-all"> View All <span>↗</span> </a>
+        </div>
+
+        <div class="movie-grid" id="popularMovies"></div>
+      </section>
+
+      <section class="genre-section" id="genres">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="section-label">FIND YOUR MOOD</span>
+              <h2>Explore by Genre</h2>
+            </div>
+
+            <a href="./genres.html" class="view-all">
+              All Genres <span>↗</span>
+            </a>
+          </div>
+
+          <div class="genre-grid" id="genreGrid"></div>
+        </div>
+      </section>
+
+      <section class="movie-section container" id="topRated">
+        <div class="section-heading">
+          <div>
+            <span class="section-label">CINEMA AT ITS BEST</span>
+            <h2>Top Rated Movies</h2>
+          </div>
+
+          <a href="./movies.html" class="view-all">
+            Explore More <span>↗</span>
+          </a>
+        </div>
+
+        <div class="movie-grid" id="topRatedMovies"></div>
+      </section>
+
+      <section class="movie-section container" id="upcoming">
+        <div class="section-heading">
+          <div>
+            <span class="section-label">COMING TO THE SCREEN</span>
+            <h2>Upcoming Movies</h2>
+          </div>
+
+          <a href="./movies.html" class="view-all">
+            Discover More <span>↗</span>
+          </a>
+        </div>
+
+        <div class="movie-grid" id="upcomingMovies"></div>
+      </section>
+
+      <section class="discovery-banner container">
+        <div class="discovery-content">
+          <span class="section-label">NEVER RUN OUT OF MOVIES</span>
+
+          <h2>
+            There's Always
+            <span>Something Worth Watching.</span>
+          </h2>
+
+          <p>
+            Explore thousands of movies and discover stories that stay with you
+            long after the credits roll.
+          </p>
+
+          <a href="./movies.html" class="btn btn-primary"> Start Exploring </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="footer">
+      <div class="container footer-content">
+        <div class="footer-brand">
+          <a href="./index.html" class="logo">
+            CINE<span>SCOPE</span><span class="logo-dot">.</span>
+          </a>
+
+          <p>
+            Discover movies. Explore stories. Find your next cinematic
+            experience.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h3>Explore</h3>
+          <a href="./movies.html">Movies</a>
+          <a href="./genres.html">Genres</a>
+          <a href="./trending.html">Trending</a>
+          <a href="./watchlist.html">Watchlist</a>
+        </div>
+
+        <div class="footer-links">
+          <h3>Discover</h3>
+          <a href="./about.html">About CineScope</a>
+          <a href="./movies.html">Explore Films</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom container">
+        <p>© <span id="currentYear"></span> CineScope. All rights reserved.</p>
+
+        <p class="tmdb-notice">
+          Movie data and images powered by TMDB. CineScope is not endorsed or
+          certified by TMDB.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
