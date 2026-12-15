@@ -180,3 +180,10 @@
     gap: 12px;
   }
 }
+
+@media (max-width: 380px) {
+  .cast-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+}
